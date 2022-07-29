@@ -75,7 +75,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf__find_by_name_kind
 * libbpf_find_vmlinux_btf_id
 
-## libbpf-0.0.7:
+## libbpf-0.0.7
 * btf_dump__emit_type_decl
 * bpf_map_delete_batch
 * bpf_map_lookup_and_delete_batch
