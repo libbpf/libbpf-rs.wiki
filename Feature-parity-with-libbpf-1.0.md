@@ -60,15 +60,15 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * bpf_map__is_internal
 * ~~[bpf_map_freeze](https://github.com/libbpf/libbpf-rs/pull/248)~~
 
-## libbpf-0.0.4:
+## libbpf-0.0.4
 * btf_dump__dump_type
 * btf_dump__free
 * btf__parse_elf
 
-## libbpf-0.0.5:
+## libbpf-0.0.5
 * bpf_btf_get_next_id
 
-## libbpf-0.0.6:
+## libbpf-0.0.6
 * bpf_map__get_pin_path
 * bpf_map__is_pinned
 * [bpf_map__set_pin_path](https://github.com/libbpf/libbpf-rs/pull/249)
@@ -90,17 +90,17 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf__align_of
 * libbpf_find_kernel_btf
 
-## libbpf-0.0.8:
+## libbpf-0.0.8
 * bpf_prog_attach_opts
 * bpf_link_update
 * bpf_link_create
 
-## libbpf-0.0.9:
+## libbpf-0.0.9
 * bpf_enable_stats
 * bpf_link_get_fd_by_id
 * bpf_program__attach_iter
 
-## libbpf-0.1:
+## libbpf-0.1
 * bpf_map__ifindex;
 * bpf_map__map_flags;
 * bpf_map__max_entries;
@@ -114,7 +114,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf__set_fd;
 * btf__set_pointer_size;
 
-## libbpf-0.2:
+## libbpf-0.2
 * bpf_prog_bind_map;
 * bpf_prog_test_run_opts;
 * bpf_program__attach_freplace;
@@ -144,7 +144,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf__set_endianness;
 * btf__str_by_offset;
 
-## libbpf-0.3:
+## libbpf-0.3
 * btf__base_btf;
 * btf__parse_elf_split;
 * btf__parse_raw_split;
@@ -153,7 +153,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf__new_split;
 * ~~[ring_buffer__epoll_fd](https://github.com/libbpf/libbpf-rs/pull/254);~~
 
-## libbpf-0.4:
+## libbpf-0.4
 * btf__add_float;
 * btf__add_type;
 * bpf_linker__add_file;
@@ -163,7 +163,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * bpf_map__inner_map;
 * bpf_object__set_kversion;
 
-## libbpf-0.5:
+## libbpf-0.5
 * bpf_map__initial_value;
 * bpf_map__pin_path;
 * bpf_map_lookup_and_delete_elem_flags;
@@ -180,7 +180,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * btf_dump__dump_type_data;
 * libbpf_set_strict_mode;
 
-## libbpf-0.6:
+## libbpf-0.6
 * bpf_map__map_extra;
 * ~~[bpf_map__set_map_extra](https://github.com/libbpf/libbpf-rs/pull/249);~~
 * bpf_object__next_map;
@@ -201,7 +201,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * libbpf_version_string;
 * perf_buffer__new_raw;
 
-## libbpf-0.7:
+## libbpf-0.7
 * bpf_btf_load;
 * bpf_program__log_buf;
 * bpf_program__log_level;
@@ -218,7 +218,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * libbpf_set_memlock_rlim;
 
 
-## libbpf-0.8:
+## libbpf-0.8
 * bpf_map__autocreate;
 * bpf_map__get_next_key;
 * bpf_map__delete_elem;
@@ -236,7 +236,7 @@ There are some APIs that are still missing. This is a compiled list of what is s
 * libbpf_register_prog_handler;
 * libbpf_unregister_prog_handler;
 
-## libbpf-1.0:
+## libbpf-1.0
 * bpf_prog_query_opts;
 * bpf_program__attach_ksyscall;
 * btf__add_enum64;
